@@ -35,3 +35,7 @@ They also flagged small text, low button contrast, and some buttons that didn't 
 
 - Figma for wireframes, mockups, and the interactive prototype
 - Personas, task flows, and moderated usability testing
+
+## What I learned
+
+- Talking to users makes the biggest difference in design. Usability testing surfaced problems we couldn't see ourselves, like text that was too small and buttons that didn't read as buttons, and their feedback shaped our most important changes.
