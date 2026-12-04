@@ -7,13 +7,31 @@ link: https://www.figma.com/proto/U92GXNXRNdpotMDaDXn2K2/INSC-439-group-project-
 
 ## Overview
 
-Ijams Nature Center's website buries field trips and volunteer opportunities under nested menus and long pages. Our group designed a mobile app that puts them up front.
+Ijams Nature Center in Knoxville, TN offers field trips and volunteer work like litter pickup, bird banding, and community science. On its website, though, those programs are buried under nested menus and long pages. Our group designed a mobile app that puts them up front.
 
-- **Research:** reviewed the existing site and built two personas, a teacher planning a field trip and a college student looking for volunteer hours.
-- **Design:** six screens (welcome, home dashboard, volunteer opportunities, calendar, event detail, and profile), each taken from sketch to wireframe to mid-fi. The main goal was cutting down on scrolling.
-- **Testing:** three participants completed tasks for finding events, signing up to volunteer, and donating. Everyone finished every task. Based on their feedback, we enlarged and bolded small text, fixed broken buttons, and added photos.
+### Research
+
+We reviewed the existing site and found that constant scrolling and deep navigation made common tasks slow. We built two personas around those problems:
+
+- **Ryan**, a teacher planning a class field trip, needs pricing, group requirements, and scheduling info without digging through multiple pages.
+- **Hannah**, a college student, needs to find volunteer shifts that fit her schedule, sign up quickly, and track hours for a class.
+
+### Design
+
+We designed six screens, each taken from sketch to wireframe to mid-fi:
+
+- **Home dashboard:** card-based sections with a photo slideshow, quick-access tabs, news, and bottom navigation to the profile, volunteer portal, and calendar.
+- **Volunteer opportunities:** search plus quick filters for date, hours, and type of work, with tags that show what each job involves.
+- **Calendar and event detail:** a condensed calendar view and event pages showing date, time, location, and price at a glance.
+- **Profile:** volunteer hours, events attended, upcoming plans, and donations in one place.
+
+### Testing
+
+Three participants did one-on-one sessions with three tasks: find event information, sign up to volunteer, and make a donation. All three completed every task. They liked that everything fit on one screen without scrolling and found the volunteer portal the easiest part.
+
+They also flagged small text, low button contrast, and some buttons that didn't work. In response, we enlarged and bolded small text, fixed the home page navigation, and added photos to make the screens feel more complete.
 
 ## What I used
 
-- Figma
-- Personas, task flows, and usability testing
+- Figma for wireframes, mockups, and the interactive prototype
+- Personas, task flows, and moderated usability testing
